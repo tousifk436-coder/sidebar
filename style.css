@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: black;
+    color: antiquewhite;
+    height: 80px;
+    i{
+      font-size: 30px;
+    }
+}
+#sidebar{
+    height: calc(100vh - 80px);
+    width: 300px;
+    background-color: blueviolet;
+    position: fixed;
+    left: -300px;
+    top: 80px;
+
+    h2{
+        padding: 20px;
+    }
+}
+#toggle:checked+#sidebar{
+    left: 0;
+}
+
+#toggle{
+    display: none;
+}
